@@ -1,0 +1,29 @@
+{
+  "name": "mobilni_aplikace",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "axios": "^1.13.6",
+    "expo": "~55.0.8",
+    "expo-background-task": "~55.0.10",
+    "expo-constants": "^55.0.9",
+    "expo-dev-client": "~55.0.18",
+    "expo-status-bar": "~55.0.4",
+    "expo-task-manager": "~55.0.10",
+    "expo-updates": "~55.0.15",
+    "lucide-react-native": "^1.6.0",
+    "react": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-cheerio": "1.0.0-rc.4",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0"
+  },
+  "private": true
+}
